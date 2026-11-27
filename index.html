@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Fototapety na wymiar i z własnego zdjęcia - Fototapety STAMPA</title>
+<meta name="description" content="Fototapety na wymiar, z własnego zdjęcia i z gotowych wzorów. Fizelina, lateks, winyl, samoprzylepne, laminat. Druk na tuszach GreenGuard Gold, cięcie na bryty, wysyłka kurierem. Infolinia 512-559-707.">
+<meta name="theme-color" content="#BE2683">
+<link rel="preload" href="fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" media="(min-width:1000px) and (min-aspect-ratio:4/3)" imagesrcset="img/hero-1366.webp 1366w, img/hero-1920.webp 1920w, img/hero-2551.webp 2551w" imagesizes="max(100vw, 180vh)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="not all and (min-width:1000px) and (min-aspect-ratio:4/3)" imagesrcset="img/hero-m-640.webp 640w, img/hero-m-1000.webp 1000w, img/hero-m-1640.webp 1640w" imagesizes="max(100vw, 116vh)" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23BE2683'/%3E%3Cpath d='M8 26C24 20 42 20 58 28M6 40c18-5 36-4 54 3M24 3c-6 18-6 40 2 58M42 4c5 18 4 38-3 57' stroke='%23fff' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Figtree";font-weight:300 900;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Figtree";font-weight:300 900;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--mag:#BE2683;--mag-2:#A11E6E;--sliw:#85224D;--ciem:#1C1219;--tekst:#1D1820;--szary:#5E5862;--tlo:#F2F3F6;--linia:#DEDDE3;--max:1240px;--top:72px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:var(--top)}
+body{margin:0;font-family:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff;font-size:17px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,48px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--szary);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font:700 17px/1 inherit;font-family:inherit;text-decoration:none;border:2px solid transparent;border-radius:4px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-mag{background:var(--mag);color:#fff}
+.btn-mag:hover{background:var(--mag-2)}
+.btn-bialy{background:#fff;color:var(--mag)}
+.btn-bialy:hover{background:#FBE9F3}
+.btn-obrys{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-obrys:hover{background:#fff;color:var(--mag)}
+
+/* naglowek */
+.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--linia)}
+.top .wrap{height:var(--top);display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1440px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--mag)}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{display:block;font-size:19px;font-weight:800;letter-spacing:.01em;line-height:1}
+.logo i{display:block;font-style:normal;font-size:13.5px;font-weight:600;letter-spacing:.42em;line-height:1;margin-top:5px;color:var(--sliw)}
+.menu{display:flex;align-items:center;gap:26px;font-size:15.5px;font-weight:600}
+.menu a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--mag)}
+.menu a.akt{border-color:var(--mag);color:var(--mag)}
+.tel-top{display:flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--tekst);font-size:16px;white-space:nowrap}
+.tel-top svg{width:18px;height:18px;color:var(--mag)}
+.burger{display:none;width:46px;height:46px;border:0;background:none;padding:0;cursor:pointer;color:var(--tekst)}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:5px auto;transition:transform .2s,opacity .2s}
+.top.otw .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.top.otw .burger span:nth-child(2){opacity:0}
+.top.otw .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;background:var(--ciem);color:#fff;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:left center}
+.hero-in{position:relative;z-index:2;min-height:calc(100svh - var(--top));display:flex;flex-direction:column;justify-content:flex-end;padding:120px 24px 32px;background:linear-gradient(180deg,rgba(28,18,25,0) 18%,rgba(28,18,25,.5) 38%,rgba(28,18,25,.72) 58%,rgba(28,18,25,.9) 100%)}
+.hero h1{font-size:clamp(32px,8.6vw,46px);font-weight:800;max-width:15ch;text-wrap:balance}
+.hero .opis{margin-top:14px;font-size:17px;line-height:1.5;color:rgba(255,255,255,.92);max-width:46ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .godz{margin-top:16px;font-size:14.5px;color:rgba(255,255,255,.8)}
+.hero .szwy{display:none}
+@media (min-width:1000px) and (min-aspect-ratio:4/3){
+  .hero{height:calc(100svh - var(--top));min-height:600px;max-height:1100px}
+  .hero picture img{object-position:right center}
+  .hero-in{position:absolute;top:0;right:0;bottom:0;min-height:0;width:max(36vw,calc(64svh - 46px),430px);background:var(--mag);border-left:6px solid #fff;justify-content:center;padding:48px clamp(36px,3.6vw,72px)}
+  .hero h1{font-size:clamp(38px,3.3vw,60px)}
+  .hero .opis{font-size:clamp(17px,1.25vw,20px)}
+  .hero .godz{color:rgba(255,255,255,.85)}
+  .hero .szwy{display:block;position:absolute;right:-90px;bottom:-110px;width:360px;height:360px;opacity:.22;pointer-events:none}
+}
+
+/* od zdjecia do sciany */
+.sek{padding:clamp(64px,8vw,112px) 0}
+.sek-szara{background:var(--tlo)}
+.naglowek{display:grid;gap:16px;margin-bottom:clamp(32px,4vw,52px)}
+.bryty{position:relative;max-width:1300px;margin:0 auto}
+.bryty-foto{position:relative}
+.bryty-foto img{width:100%;height:auto;aspect-ratio:1300/742}
+.bryty-foto .szew{position:absolute;top:0;bottom:0;width:5px;margin-left:-2.5px;background:#fff}
+.miara{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--szary);margin-bottom:12px}
+.miara::before,.miara::after{content:"";flex:1;height:1px;background:var(--szary);opacity:.6}
+.miara span{white-space:nowrap}
+.kroki{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:22px;list-style:none;padding:0}
+.kroki li{padding:0 18px 0 0;border-top:2px solid var(--mag);padding-top:14px;margin-right:5px}
+.kroki h3{font-size:18px;margin-bottom:6px}
+.kroki p{font-size:15.5px;color:var(--szary);line-height:1.5}
+
+/* materialy */
+.mat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}
+.mat-lista{border-top:1px solid var(--linia)}
+.mat-lista div{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--linia)}
+.mat-lista dt{font-weight:800;font-size:18px}
+.mat-lista dd{margin:0;color:var(--szary)}
+.lam{margin-top:22px;font-size:16px;color:var(--szary)}
+.lam b{color:var(--tekst)}
+.eko{margin-top:28px;padding:22px 24px;background:#fff;border:1px solid var(--linia)}
+.sek-szara .eko{background:#fff}
+.eko b{display:block;font-size:18px;margin-bottom:4px;color:var(--sliw)}
+
+/* wzory */
+.wzory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.wzory h3{font-size:22px;margin-bottom:10px;padding-bottom:10px;border-bottom:2px solid var(--mag)}
+.wzory ul{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}
+.wzory li{break-inside:avoid}
+.wzory a{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--linia);text-decoration:none;font-weight:600}
+.wzory a:hover{color:var(--mag)}
+.wzory a::after{content:"";width:9px;height:9px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);align-self:center;opacity:.5;flex:none}
+.wlasne{margin-top:clamp(36px,5vw,56px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:28px 0 0;border-top:1px solid var(--linia)}
+.wlasne p{font-size:19px;font-weight:600;max-width:52ch}
+
+/* dla firm */
+.firmy{background:var(--ciem);color:#fff;position:relative;overflow:hidden}
+.firmy .lead{color:rgba(255,255,255,.78)}
+.firmy-siatka{position:absolute;right:-160px;top:50%;width:620px;height:620px;transform:translateY(-50%);opacity:.35;pointer-events:none}
+.firmy-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;margin-top:8px}
+.firmy-grid div{padding:22px 0;border-top:1px solid rgba(255,255,255,.18)}
+.firmy-grid h3{color:#fff;margin-bottom:8px}
+.firmy-grid p{color:rgba(255,255,255,.75);font-size:16px}
+.firmy .btn{margin-top:36px}
+
+/* zamowienie */
+.zam{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:start}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:14.5px;font-weight:700}
+label.cala{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;width:100%;min-height:50px;padding:12px 14px;border:1px solid #C9C7CF;border-radius:4px;background:#fff;color:var(--tekst)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--mag);outline-offset:1px;border-color:var(--mag)}
+.wym{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}
+.wym span{color:var(--szary);font-weight:600}
+.plik{border:1px dashed #B9B6C0;padding:14px;border-radius:4px;font-weight:400;color:var(--szary);font-size:15px}
+.plik input{border:0;padding:6px 0 0;min-height:0}
+form .btn{grid-column:1/-1;justify-self:start}
+.uwaga{grid-column:1/-1;font-size:14px;color:var(--szary)}
+.kontakt{border-top:2px solid var(--mag);padding-top:22px;display:grid;gap:22px}
+.kontakt .duzy{font-size:clamp(28px,3vw,38px);font-weight:800;text-decoration:none;color:var(--mag);letter-spacing:-.01em}
+.kontakt h3{font-size:16px;color:var(--szary);font-weight:600;margin-bottom:4px}
+.kontakt p{font-size:17px}
+.kontakt a{text-decoration-color:rgba(190,38,131,.4)}
+
+/* stopka */
+.stopka{background:var(--tlo);padding:48px 0 32px;font-size:15px;color:var(--szary)}
+.stopka-g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+.stopka h4{margin:0 0 10px;font-size:15px;color:var(--tekst)}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--mag)}
+.stopka .logo{margin-bottom:14px}
+.stopka-d{margin-top:32px;padding-top:20px;border-top:1px solid var(--linia);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.pasek{display:none}
+
+/* znak */
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1180px){
+  .menu{gap:18px;font-size:15px}
+  .tel-top span{display:none}
+}
+@media (max-width:999px){
+  :root{--top:64px}
+  .menu{display:none;position:fixed;top:var(--top);left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 32px;overflow:auto}
+  .top.otw .menu{display:flex}
+  .menu a{font-size:21px;font-weight:700;padding:16px 0;border-bottom:1px solid var(--linia)}
+  .menu a.akt{border-bottom-color:var(--linia)}
+  .menu .btn{margin-top:22px;border-bottom:0;font-size:17px}
+  .burger{display:block}
+  .tel-top{display:none}
+  .logo svg{width:38px;height:38px}
+  .logo b{font-size:17px}
+  .logo i{font-size:12px}
+  .kroki{grid-template-columns:1fr;gap:0}
+  .kroki li{margin:0;padding:14px 0 16px;border-top:1px solid var(--linia);display:grid;grid-template-columns:150px 1fr;gap:14px}
+  .kroki li:first-child{border-top:2px solid var(--mag)}
+  .mat,.zam{grid-template-columns:1fr}
+  .firmy-grid{grid-template-columns:1fr 1fr}
+  .stopka-g{grid-template-columns:1fr 1fr}
+  .stopka-g>div:first-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .hero-in{padding:110px 18px 28px}
+  .hero .cta .btn{flex:1 1 100%}
+  .kroki li{grid-template-columns:1fr;gap:4px}
+  .mat-lista div{grid-template-columns:1fr;gap:4px}
+  .wzory{grid-template-columns:1fr}
+  .firmy-grid{grid-template-columns:1fr}
+  .firmy-siatka{width:420px;height:420px;right:-200px;top:70px;transform:none;opacity:.35}
+  form{grid-template-columns:1fr}
+  .pasek{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:25;background:#fff;border-top:1px solid var(--linia);transform:translateY(110%);transition:transform .25s}
+  .pasek.widac{transform:none}
+  .pasek a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;font-weight:800;text-decoration:none}
+  .pasek a+a{background:var(--mag);color:#fff}
+  .pasek svg{width:18px;height:18px}
+  .stopka{padding-bottom:88px}
+}
+@media (max-width:420px){.miara{font-size:12.5px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="kula" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#E05AA8"/><stop offset=".55" stop-color="#BE2683"/><stop offset="1" stop-color="#85224D"/></radialGradient>
+    <clipPath id="kolo"><circle cx="32" cy="32" r="29"/></clipPath>
+    <symbol id="znak" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="29" fill="url(#kula)"/>
+      <g clip-path="url(#kolo)" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round">
+        <path d="M2 21C18 14 42 13 63 22"/><path d="M1 35C20 29 44 30 64 38"/><path d="M4 50C22 45 42 46 60 53"/>
+        <path d="M21 1C13 19 13 42 22 64"/><path d="M36 0C30 19 30 42 37 64"/><path d="M50 4C47 21 47 41 52 60"/>
+      </g>
+    </symbol>
+    <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="foto" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 5h18v14H3zM8 5v14M13 5v14M18 5v14"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Fototapety STAMPA - strona główna">
+      <svg aria-hidden="true"><use href="#znak"/></svg>
+      <span><b>FOTOTAPETY</b><i>STAMPA</i></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu główne">
+      <a href="#" class="akt" aria-current="page">Start</a>
+      <a href="#jak">Z własnego zdjęcia</a>
+      <a href="#wzory">Gotowe wzory</a>
+      <a href="#materialy">Materiały</a>
+      <a href="#firmy">Dla firm</a>
+      <a href="#zamow">Kontakt</a>
+    </nav>
+    <a class="tel-top" href="tel:+48512559707"><svg aria-hidden="true"><use href="#tel"/></svg><span>512-559-707</span></a>
+    <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <picture>
+    <source media="(min-width:1000px) and (min-aspect-ratio:4/3)" type="image/webp" srcset="img/hero-1366.webp 1366w, img/hero-1920.webp 1920w, img/hero-2551.webp 2551w" sizes="max(100vw, 180vh)">
+    <img src="img/hero-m-1000.webp" srcset="img/hero-m-640.webp 640w, img/hero-m-1000.webp 1000w, img/hero-m-1640.webp 1640w" sizes="max(100vw, 116vh)" width="1640" height="1417" alt="Salon z fototapetą w duże kwiaty na całej ścianie" fetchpriority="high">
+  </picture>
+  <div class="hero-in">
+    <h1 id="h1">Fototapety na wymiar i&nbsp;z&nbsp;własnego zdjęcia</h1>
+    <p class="opis">Fototapeta dokładnie taka, jakiej potrzebujesz. Przygotowujemy projekt, drukujemy i tniemy na bryty pod wymiar Twojej ściany, a kurier przywozi gotową paczkę.</p>
+    <div class="cta">
+      <a class="btn btn-bialy" href="#zamow"><svg aria-hidden="true"><use href="#foto"/></svg>Zamów ze swojego zdjęcia</a>
+      <a class="btn btn-obrys" href="tel:+48512559707"><svg aria-hidden="true"><use href="#tel"/></svg>512-559-707</a>
+    </div>
+    <p class="godz">Infolinia pn-pt 10-17, sob 11-15</p>
+    <svg class="szwy" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width=".7"><circle cx="32" cy="32" r="29"/><path d="M2 21C18 14 42 13 63 22M1 35C20 29 44 30 64 38M4 50C22 45 42 46 60 53M21 1C13 19 13 42 22 64M36 0C30 19 30 42 37 64M50 4C47 21 47 41 52 60"/></g></svg>
+  </div>
+</section>
+
+<section class="sek" id="jak" aria-labelledby="h-jak">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2 id="h-jak">Od Twojego zdjęcia do gotowej ściany</h2>
+      <p class="lead">Każda fototapeta powstaje u nas od początku do końca: od przygotowania projektu, przez druk, po cięcie. Nie pracujemy na gotowych formatach, tylko na wymiarze Twojej ściany, dlatego wzór pasuje bez nieestetycznych łączeń.</p>
+    </div>
+    <div class="bryty">
+      <div class="miara" aria-hidden="true"><span>szerokość ściany w cm</span></div>
+      <div class="bryty-foto">
+        <img src="img/brzozy-1300.webp" srcset="img/brzozy-700.webp 700w, img/brzozy-1300.webp 1300w" sizes="(min-width:1348px) 1300px, calc(100vw - 48px)" width="1300" height="742" loading="lazy" decoding="async" alt="Fototapeta z brzozowym lasem we mgle na ścianie salonu">
+        <i class="szew" style="left:20%"></i><i class="szew" style="left:40%"></i><i class="szew" style="left:60%"></i><i class="szew" style="left:80%"></i>
+      </div>
+      <ol class="kroki">
+        <li><h3>Zdjęcie albo wzór</h3><p>Fotografia z podróży, grafika, własny projekt albo jeden z setek gotowych motywów.</p></li>
+        <li><h3>Wymiar ściany</h3><p>Podajesz szerokość i wysokość, kadr ustawiasz sam albo z naszą pomocą.</p></li>
+        <li><h3>Podkład</h3><p>Fizelina, materiał samoprzylepny, lateks albo winyl o strukturze płótna.</p></li>
+        <li><h3>Druk i cięcie</h3><p>Maszyna Mutoh i ploter Roland, cięcie na bryty z dokładnością 0-2 mm.</p></li>
+        <li><h3>Kurier</h3><p>Paczka jest u Ciebie następnego dnia od wysyłki.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sek sek-szara" id="materialy" aria-labelledby="h-mat">
+  <div class="wrap mat">
+    <div class="naglowek">
+      <h2 id="h-mat">Na czym drukujemy</h2>
+      <p class="lead">Podkład dobierasz do pomieszczenia, sposobu montażu i budżetu. Cena fototapety zależy od materiału i rozmiaru.</p>
+      <div class="eko"><b>Tusze z certyfikatem GreenGuard Gold</b>Drukujemy tuszami eko-żywicznymi bez intensywnego zapachu, dlatego nasze fototapety można kłaść także w przedszkolach, szkołach i placówkach medycznych.</div>
+    </div>
+    <div>
+      <dl class="mat-lista">
+        <div><dt>Fizelina</dt><dd>Trwała i łatwa w montażu. Włóknina nie rozciąga się pod wpływem kleju ani wilgoci i przepuszcza powietrze, co ogranicza pęcherze.</dd></div>
+        <div><dt>Samoprzylepna</dt><dd>Szybka aplikacja bez kleju. Pasy można odkleić i przykleić ponownie, gdy trzeba poprawić ułożenie.</dd></div>
+        <div><dt>Lateks</dt><dd>Satynowy papier lateksowy o wysokiej jakości druku, odporny na uszkodzenia i dobrze kryjący nierówności ściany.</dd></div>
+        <div><dt>Winyl na fizelinie</dt><dd>Struktura płótna, wersja PREMIUM. Odporny, do bardziej wymagających przestrzeni.</dd></div>
+      </dl>
+      <p class="lam"><b>Laminat do każdego podkładu.</b> Chroni przed wilgocią, przetarciami i blaknięciem. Laminowaną fototapetę można myć lekko zwilżoną ściereczką, co docenisz w kuchni, łazience i pokoju dziecka.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sek" id="wzory" aria-labelledby="h-wzory">
+  <div class="wrap">
+    <div class="naglowek">
+      <h2 id="h-wzory">Gotowe wzory</h2>
+      <p class="lead">Nie masz własnego zdjęcia? Wybierz z setek motywów: od górskich krajobrazów i plaż po panoramy Nowego Jorku i abstrakcje. Każdy wzór drukujemy na wymiar.</p>
+    </div>
+    <div class="wzory">
+      <div>
+        <h3>Tematy</h3>
+        <ul>
+          <li><a href="#zamow">Góry</a></li><li><a href="#zamow">Lasy</a></li><li><a href="#zamow">Plaża</a></li><li><a href="#zamow">Wodospady</a></li><li><a href="#zamow">Kwiaty</a></li><li><a href="#zamow">Zwierzęta</a></li><li><a href="#zamow">Uliczki</a></li><li><a href="#zamow">Nowy Jork</a></li><li><a href="#zamow">Niebo</a></li><li><a href="#zamow">Rafa koralowa</a></li><li><a href="#zamow">Abstrakcje</a></li><li><a href="#zamow">3D</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Pomieszczenia</h3>
+        <ul>
+          <li><a href="#zamow">Salon</a></li><li><a href="#zamow">Sypialnia</a></li><li><a href="#zamow">Kuchnia</a></li><li><a href="#zamow">Łazienka</a></li><li><a href="#zamow">Pokój dziecięcy</a></li><li><a href="#zamow">Pokój młodzieżowy</a></li><li><a href="#firmy">Gabinet</a></li><li><a href="#firmy">Biuro i recepcja</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wlasne">
+      <p>Masz zdjęcie, które chcesz mieć na całej ścianie? Wystarczy plik dobrej jakości, resztą zajmiemy się my.</p>
+      <a class="btn btn-mag" href="#zamow"><svg aria-hidden="true"><use href="#foto"/></svg>Wyślij swoje zdjęcie</a>
+    </div>
+  </div>
+</section>
+
+<section class="sek firmy" id="firmy" aria-labelledby="h-firmy">
+  <svg class="firmy-siatka" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#BE2683" stroke-width=".5"><circle cx="32" cy="32" r="29"/><path d="M2 21C18 14 42 13 63 22M1 35C20 29 44 30 64 38M4 50C22 45 42 46 60 53M21 1C13 19 13 42 22 64M36 0C30 19 30 42 37 64M50 4C47 21 47 41 52 60"/></g></svg>
+  <div class="wrap">
+    <div class="naglowek">
+      <h2 id="h-firmy">Dla firm i placówek</h2>
+      <p class="lead">Wnętrze często mówi więcej niż słowa. Fototapeta na całą ścianę porządkuje aranżację gabinetu, recepcji czy lokalu bez kosztownego remontu.</p>
+    </div>
+    <div class="firmy-grid">
+      <div><h3>Gabinety i kancelarie</h3><p>Panoramy miast, architektura, minimalistyczne wzory. W gabinecie psychologa natura: lasy, góry, woda.</p></div>
+      <div><h3>Przedszkola, szkoły, gabinety medyczne</h3><p>Tusze z certyfikatem GreenGuard Gold i laminat, który można myć.</p></div>
+      <div><h3>Salony, restauracje, lokale usługowe</h3><p>Materiał odporny na ścieranie tam, gdzie jest duży ruch, albo wersja samoprzylepna do szybkiego montażu.</p></div>
+    </div>
+    <p class="lead" style="margin-top:28px">Zapraszamy też do współpracy firmy, które chciałyby zostać dystrybutorem naszych fototapet.</p>
+    <a class="btn btn-mag" href="#zamow">Zapytaj o ofertę dla firmy</a>
+  </div>
+</section>
+
+<section class="sek" id="zamow" aria-labelledby="h-zam">
+  <div class="wrap zam">
+    <div>
+      <div class="naglowek">
+        <h2 id="h-zam">Wyślij zdjęcie i wymiar ściany</h2>
+        <p class="lead">Przed drukiem możesz skonsultować kadr i jakość pliku, co szczególnie przydaje się przy własnych zdjęciach.</p>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('.uwaga').textContent='To podgląd strony, formularz jeszcze nie wysyła wiadomości.'">
+        <label>Imię<input name="imie" autocomplete="given-name"></label>
+        <label>Telefon lub e-mail<input name="kontakt" autocomplete="email"></label>
+        <label class="cala">Wymiar ściany (cm)
+          <span class="wym"><input inputmode="numeric" placeholder="szerokość" aria-label="Szerokość w cm"><span>x</span><input inputmode="numeric" placeholder="wysokość" aria-label="Wysokość w cm"></span>
+        </label>
+        <label>Podkład<select name="podklad"><option>Fizelina</option><option>Samoprzylepna</option><option>Lateks</option><option>Winyl na fizelinie (płótno)</option><option>Nie wiem, proszę o radę</option></select></label>
+        <label>Laminat<select name="laminat"><option>Tak</option><option>Nie</option><option>Proszę o radę</option></select></label>
+        <label class="cala plik">Zdjęcie lub projekt (JPG, PNG, PDF)<input type="file" name="plik" accept="image/*,.pdf"></label>
+        <label class="cala">Wiadomość<textarea name="wiad" placeholder="Np. pomieszczenie, okno lub drzwi na ścianie, termin"></textarea></label>
+        <button class="btn btn-mag" type="submit">Wyślij zapytanie</button>
+        <p class="uwaga" aria-live="polite">Odpowiadamy w godzinach pracy infolinii.</p>
+      </form>
+    </div>
+    <aside class="kontakt" aria-label="Kontakt">
+      <div><h3>Infolinia i stan zamówienia</h3><a class="duzy" href="tel:+48512559707">512-559-707</a><p>pn-pt 10-17, sob 11-15</p></div>
+      <div><h3>E-mail</h3><p><a href="mailto:biuro@fototapetygdynia.pl">biuro@fototapetygdynia.pl</a></p></div>
+      <div><h3>Płatność i dostawa</h3><p>Przelewy24 i Tpay, zamówienie od razu trafia do realizacji. Kurier dostarcza paczkę następnego dnia od wysyłki.</p></div>
+      <div><h3>Czas realizacji</h3><p>Ok. 2-3 dni robocze.</p></div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <div class="stopka-g">
+      <div>
+        <a class="logo" href="#" aria-label="Fototapety STAMPA"><svg aria-hidden="true"><use href="#znak"/></svg><span><b>FOTOTAPETY</b><i>STAMPA</i></span></a>
+        <p>Drukarnia STAMPA Jarosław Wojtuniak<br>ul. Księdza Ignacego Ziembickiego 77, 26-634 Małęczyn<br>NIP 7961147794</p>
+      </div>
+      <div><h4>Oferta</h4><ul><li><a href="#jak">Z własnego zdjęcia</a></li><li><a href="#jak">Na wymiar</a></li><li><a href="#wzory">Gotowe wzory</a></li><li><a href="#firmy">Dla firm</a></li></ul></div>
+      <div><h4>Informacje</h4><ul><li><a href="#materialy">Materiały</a></li><li><a href="#zamow">Regulamin sklepu</a></li><li><a href="#zamow">Polityka prywatności</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+48512559707">512-559-707</a></li><li><a href="mailto:biuro@fototapetygdynia.pl">biuro@fototapetygdynia.pl</a></li></ul></div>
+    </div>
+    <div class="stopka-d">
+      <span>© 2026 Fototapety STAMPA, fototapetygdynia.pl</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=fototapetygdynia.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<nav class="pasek" id="pasek" aria-label="Szybki kontakt">
+  <a href="tel:+48512559707"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń</a>
+  <a href="#zamow"><svg aria-hidden="true"><use href="#foto"/></svg>Wyślij zdjęcie</a>
+</nav>
+
+<script>
+(function(){
+  var top=document.getElementById('top'),b=top.querySelector('.burger'),m=document.getElementById('menu');
+  b.addEventListener('click',function(){var o=top.classList.toggle('otw');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');document.body.style.overflow=o?'hidden':''});
+  m.addEventListener('click',function(e){if(e.target.closest('a')){top.classList.remove('otw');b.setAttribute('aria-expanded','false');document.body.style.overflow=''}});
+  var p=document.getElementById('pasek'),h=document.querySelector('.hero');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){p.classList.toggle('widac',!e[0].isIntersecting)}).observe(h)}
+})();
+</script>
+</body>
+</html>
